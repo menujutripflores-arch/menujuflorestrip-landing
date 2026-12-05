@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Menujuflores Landing</title>
+    <meta name="description" content="An app made by https://hercules.app" />
+    <meta name="author" content="Hercules" />
+    <link rel="icon" href="https://hercules-cdn.com/file_FNNbDOdBvYlhkOQ85FAu7txO" />
+    <meta property="og:title" content="Hercules App" />
+    <meta
+      property="og:description"
+      content="An app made by https://hercules.app"
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://hercules.app/og/app/01KPFYRESX1RAVB4B4KXASP3QT.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:image"
+      content="https://hercules.app/og/app/01KPFYRESX1RAVB4B4KXASP3QT.png"
+    />
+    <meta name="twitter:site" content="@usehercules" />
+
+    <!-- Fonts -->
+    
+    
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Geist+Mono:wght@100..900&family=Geist:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+      crossorigin
+    />
+
+    <!-- Detect dark mode preference and set the class before next-themes loads. This avoids a flash of unstyled content (FOUC) when the page loads. -->
+    <script>
+      try {
+        let theme = localStorage.getItem("theme");
+        if (theme === "system" || !theme) {
+          let prefersDark = window.matchMedia(
+            "(prefers-color-scheme: dark)",
+          ).matches;
+          theme = prefersDark ? "dark" : "light";
+        }
+        document.documentElement.classList.add(theme);
+      } catch (e) {}
+    </script>
+
+    <script type="module" crossorigin src="/assets/index-D9Rqh0vU.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DsdSB3yb.css">
+  <script type="module" src="/_hercules/i.js?websiteId=01KPFYRESX1RAVB4B4KXASP3QT&organizationId=org_01KPFYR8PBBREEC5BS64JKQCKW"></script></head>
+  <body>
+    <div id="root"></div>
+  <script>
+  (function () {
+    function initHerculesBadge() {
+      const badge = document.getElementById("8c502257");
+      if (!badge) return;
+
+      // Get referral information
+      const hostname = window.location.hostname || "unknown";
+      const fullUrl = encodeURIComponent(window.location.href);
+
+      // Build tracking URL with UTM parameters
+      const baseUrl = "https://hercules.app";
+      const params = new URLSearchParams({
+        utm_source: hostname,
+        utm_medium: "watermark_banner",
+        utm_campaign: "built_with_hercules",
+        referrer: fullUrl,
+      });
+
+      // Update the CTA href with tracking parameters
+      const cta = document.getElementById("8c502257-cta");
+      if (cta) {
+        cta.href = baseUrl + "?" + params.toString();
+      }
+    }
+
+    // Initialize when DOM is ready
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", initHerculesBadge);
+    } else {
+      initHerculesBadge();
+    }
+  })();
+</script>
+<aside
+  id="8c502257"
+  role="complementary"
+  aria-label="Built with Hercules"
+  style="
+    position: fixed;
+    bottom: 16px;
+    right: 16px;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    gap: 0;
+    font-family:
+      -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;,
+      Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    pointer-events: auto;
+    user-select: none;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+  "
+>
+  <a
+    id="8c502257-cta"
+    href="https://hercules.app"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Built with Hercules"
+    style="
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 12px;
+      text-decoration: none;
+      color: inherit;
+      white-space: nowrap;
+    "
+  >
+    <svg
+      width="14"
+      height="14"
+      viewBox="0 0 16 16"
+      fill="currentColor"
+      xmlns="http://www.w3.org/2000/svg"
+      style="flex-shrink: 0"
+    >
+      <path d="m7.99 0-7.01 9.38 6.02-.42-4.96 7.04 12.96-10-7.01.47 7.01-6.47z"></path>
+    </svg>
+    <span>Built with <strong>Hercules</strong></span>
+  </a>
+</aside>
+<style>
+  /* Light mode styles */
+  @media (prefers-color-scheme: light) {
+    #8c502257 {
+      background-color: #1a1a1a !important;
+      color: #ffffff !important;
+    }
+
+    #8c502257:hover {
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25) !important;
+    }
+  }
+
+  /* Dark mode styles */
+  @media (prefers-color-scheme: dark) {
+    #8c502257 {
+      background-color: #1a1a1a !important;
+      color: #ffffff !important;
+      box-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.4),
+        0 0 0 1px rgba(255, 255, 255, 0.1) !important;
+    }
+
+    #8c502257:hover {
+      box-shadow:
+        0 4px 12px rgba(0, 0, 0, 0.5),
+        0 0 0 1px rgba(255, 255, 255, 0.15) !important;
+    }
+  }
+
+  #8c502257-cta:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+  }
+
+  @media (max-width: 640px) {
+    #8c502257 {
+      bottom: 12px !important;
+      right: 12px !important;
+      font-size: 12px !important;
+    }
+  }
+
+  @media print {
+    #8c502257 {
+      display: none !important;
+    }
+  }
+</style>
+</body>
+</html>
